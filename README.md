@@ -2,7 +2,7 @@
 ## 👋 Hey there! Thrilled to see you checking out my GitHub profile. Dive into my projects and let's connect! 😄
 
 <!--
-**Jaime2003z/Jaime2003z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CodeByJaime/CodeByJaime** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
